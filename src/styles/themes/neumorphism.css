@@ -1,0 +1,203 @@
+html[data-theme='neumorphism'] {
+  color-scheme: light;
+
+  --bg-base: #e4e9f2;
+  --bg-elevated: #e9eef6;
+  --ink: #252b38;
+  --ink-muted: #586173;
+  --violet: #b63a30;
+  --teal: #0e6f68;
+  --amber: #a84312;
+
+  --glass-fill: #e4e9f2;
+  --glass-fill-strong: #e9eef6;
+  --glass-border: rgba(163, 177, 198, 0.45);
+
+  --theme-focus: #b63a30;
+
+  --neu-shadow-raised: 6px 6px 14px rgba(163, 177, 198, 0.62), -6px -6px 14px rgba(255, 255, 255, 0.92);
+  --neu-shadow-small: 3px 3px 8px rgba(163, 177, 198, 0.55), -3px -3px 8px rgba(255, 255, 255, 0.9);
+  --neu-shadow-hover: 9px 9px 18px rgba(163, 177, 198, 0.62), -9px -9px 18px rgba(255, 255, 255, 0.92);
+  --neu-shadow-inset: inset 4px 4px 9px rgba(163, 177, 198, 0.62), inset -4px -4px 9px rgba(255, 255, 255, 0.9);
+  --neu-shadow-inset-small: inset 2px 2px 5px rgba(163, 177, 198, 0.55), inset -2px -2px 5px rgba(255, 255, 255, 0.88);
+}
+
+/* ---------- Background ---------- */
+
+html[data-theme='neumorphism'] .blob-field {
+  background: var(--bg-base);
+}
+
+html[data-theme='neumorphism'] .blob {
+  display: none;
+}
+
+html[data-theme='neumorphism'] ::selection {
+  background: var(--violet);
+  color: #ffffff;
+}
+
+/* ---------- Surfaces ---------- */
+
+html[data-theme='neumorphism'] .glass-panel,
+html[data-theme='neumorphism'] .glass-panel-strong {
+  background: var(--glass-fill);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  box-shadow: var(--neu-shadow-raised);
+}
+
+html[data-theme='neumorphism'] .glass-panel-strong {
+  background: var(--glass-fill-strong);
+}
+
+html[data-theme='neumorphism'] .glass-nav {
+  background: var(--glass-fill);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  box-shadow: var(--neu-shadow-raised);
+}
+
+html[data-theme='neumorphism'] .theme-mini-panel {
+  background: var(--bg-elevated);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--neu-shadow-raised);
+}
+
+/* ---------- Interactive controls ---------- */
+
+html[data-theme='neumorphism'] button.glass-panel,
+html[data-theme='neumorphism'] a.glass-panel {
+  box-shadow: var(--neu-shadow-small);
+}
+
+html[data-theme='neumorphism'] button.glass-panel:hover,
+html[data-theme='neumorphism'] a.glass-panel:hover,
+html[data-theme='neumorphism'] a.theme-card-link:hover {
+  background: var(--glass-fill);
+  border-color: rgba(182, 58, 48, 0.38);
+  box-shadow: var(--neu-shadow-hover);
+}
+
+html[data-theme='neumorphism'] button.glass-panel:active {
+  box-shadow: var(--neu-shadow-inset-small);
+}
+
+html[data-theme='neumorphism'] .theme-primary {
+  background: var(--glass-fill);
+  color: var(--violet);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--neu-shadow-small);
+}
+
+html[data-theme='neumorphism'] .theme-primary:hover {
+  border-color: rgba(182, 58, 48, 0.45);
+  box-shadow: var(--neu-shadow-raised);
+}
+
+html[data-theme='neumorphism'] .theme-primary:active {
+  box-shadow: var(--neu-shadow-inset-small);
+}
+
+/* ---------- Inputs ---------- */
+
+html[data-theme='neumorphism'] input.glass-panel,
+html[data-theme='neumorphism'] textarea.glass-panel,
+html[data-theme='neumorphism'] select.glass-panel {
+  background: var(--glass-fill);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--neu-shadow-inset);
+}
+
+html[data-theme='neumorphism'] input.glass-panel:focus-visible,
+html[data-theme='neumorphism'] textarea.glass-panel:focus-visible,
+html[data-theme='neumorphism'] select.glass-panel:focus-visible,
+html[data-theme='neumorphism'] .glass-panel input:focus-visible {
+  outline: 2px solid var(--theme-focus);
+  outline-offset: 2px;
+  box-shadow:
+    var(--neu-shadow-inset),
+    0 0 0 3px rgba(182, 58, 48, 0.16);
+}
+
+html[data-theme='neumorphism'] .scheme-dark {
+  color-scheme: light;
+}
+
+html[data-theme='neumorphism'] [class~='bg-black/20'] {
+  background: var(--bg-base);
+  box-shadow: var(--neu-shadow-inset);
+}
+
+html[data-theme='neumorphism'] [class~='border-white/15'],
+html[data-theme='neumorphism'] [class~='border-white/25'] {
+  border-color: rgba(88, 97, 115, 0.4);
+}
+
+/* ---------- Certificates ---------- */
+
+html[data-theme='neumorphism'] .cert-card {
+  background: var(--glass-fill);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  box-shadow: var(--neu-shadow-raised);
+}
+
+html[data-theme='neumorphism'] .cert-card:hover,
+html[data-theme='neumorphism'] .cert-card:focus-visible {
+  border-color: rgba(182, 58, 48, 0.45);
+  box-shadow: var(--neu-shadow-hover);
+}
+
+/* ---------- Theme switcher ---------- */
+
+html[data-theme='neumorphism'] .theme-switcher-trigger {
+  background: var(--glass-fill);
+  border: 1px solid var(--glass-border);
+  color: var(--ink);
+  box-shadow: var(--neu-shadow-small);
+}
+
+html[data-theme='neumorphism'] .theme-switcher-trigger:hover,
+html[data-theme='neumorphism'] .theme-switcher-trigger[aria-expanded='true'] {
+  border-color: rgba(182, 58, 48, 0.42);
+  box-shadow: var(--neu-shadow-raised);
+}
+
+html[data-theme='neumorphism'] .theme-switcher-trigger:active {
+  box-shadow: var(--neu-shadow-inset-small);
+}
+
+html[data-theme='neumorphism'] .theme-switcher-trigger:focus-visible {
+  outline: 2px solid var(--theme-focus);
+  outline-offset: 2px;
+}
+
+html[data-theme='neumorphism'] .theme-switcher-menu {
+  background: var(--bg-elevated);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  box-shadow: var(--neu-shadow-hover);
+}
+
+html[data-theme='neumorphism'] .theme-switcher-option:hover {
+  background: rgba(163, 177, 198, 0.16);
+}
+
+html[data-theme='neumorphism'] .theme-switcher-option[aria-selected='true'] {
+  background: rgba(182, 58, 48, 0.09);
+  box-shadow: var(--neu-shadow-inset-small);
+}
+
+/* ---------- Focus visibility ---------- */
+
+html[data-theme='neumorphism'] a:focus-visible,
+html[data-theme='neumorphism'] button:focus-visible,
+html[data-theme='neumorphism'] [tabindex]:focus-visible {
+  outline: 2px solid var(--theme-focus);
+  outline-offset: 2px;
+}

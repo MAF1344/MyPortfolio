@@ -1,4 +1,6 @@
 @import 'tailwindcss';
+@import '../styles/themes/classic.css';
+@import '../styles/themes/neumorphism.css';
 
 :root {
   --bg-base: #0a0e1a;
@@ -225,4 +227,72 @@ body {
 .cert-card:focus-visible {
   transform: translateY(-4px);
   border-color: rgba(251, 146, 60, 0.65);
+}
+
+/* ---------- Theme switcher ---------- */
+
+.theme-switcher-trigger {
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    color 0.2s ease;
+}
+
+.theme-switcher-option {
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.theme-switcher-menu {
+  transform-origin: top right;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-4px) scale(0.98);
+  pointer-events: none;
+  transition:
+    opacity 0.18s ease,
+    transform 0.18s ease,
+    visibility 0s linear 0.18s;
+}
+
+.theme-switcher-menu[data-open='true'] {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+  transition:
+    opacity 0.18s ease,
+    transform 0.18s ease,
+    visibility 0s linear 0s;
+}
+
+/* ---------- Theme transition ---------- */
+
+body,
+.glass-panel,
+.glass-panel-strong,
+.glass-nav,
+.theme-mini-panel {
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    color 0.3s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-switcher-trigger,
+  .theme-switcher-option,
+  .theme-switcher-menu,
+  body,
+  .glass-panel,
+  .glass-panel-strong,
+  .glass-nav,
+  .theme-mini-panel {
+    animation: none;
+    transition: none;
+  }
 }

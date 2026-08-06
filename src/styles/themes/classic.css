@@ -1,0 +1,83 @@
+html[data-theme='classic'] {
+  color-scheme: dark;
+
+  --bg-base: #0a0e1a;
+  --bg-elevated: #0f1424;
+  --ink: #eef2ff;
+  --ink-muted: #8b93a7;
+  --violet: #8b7fff;
+  --teal: #2dd4bf;
+  --amber: #fb923c;
+
+  --glass-fill: rgba(255, 255, 255, 0.05);
+  --glass-fill-strong: rgba(255, 255, 255, 0.09);
+  --glass-border: rgba(255, 255, 255, 0.12);
+
+  --theme-focus: #8b7fff;
+}
+
+html[data-theme='classic'] input:focus-visible,
+html[data-theme='classic'] textarea:focus-visible,
+html[data-theme='classic'] select:focus-visible,
+html[data-theme='classic'] input.glass-panel:focus-visible,
+html[data-theme='classic'] textarea.glass-panel:focus-visible,
+html[data-theme='classic'] select.glass-panel:focus-visible {
+  outline: 2px solid var(--theme-focus);
+  outline-offset: 2px;
+}
+
+/* ---------- Theme switcher ---------- */
+
+html[data-theme='classic'] .theme-switcher-trigger {
+  background: rgba(10, 14, 26, 0.62);
+  border: 1px solid var(--glass-border);
+  color: var(--ink);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 4px 16px rgba(0, 0, 0, 0.28);
+}
+
+html[data-theme='classic'] .theme-switcher-trigger:hover,
+html[data-theme='classic'] .theme-switcher-trigger[aria-expanded='true'] {
+  background: rgba(15, 20, 36, 0.8);
+  border-color: rgba(139, 127, 255, 0.45);
+}
+
+html[data-theme='classic'] .theme-switcher-trigger:focus-visible {
+  outline: 2px solid var(--theme-focus);
+  outline-offset: 2px;
+}
+
+html[data-theme='classic'] .theme-switcher-menu {
+  background: rgba(10, 14, 26, 0.94);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    0 16px 48px rgba(0, 0, 0, 0.5);
+}
+
+html[data-theme='classic'] .theme-switcher-option:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+html[data-theme='classic'] .theme-switcher-option[aria-selected='true'] {
+  background: rgba(139, 127, 255, 0.14);
+}
+
+/* ---------- Mobile navigation panel ---------- */
+
+html[data-theme='classic'] .mobile-nav-panel {
+  z-index: 60;
+  background: #121420;
+  background: rgba(18, 20, 32, 0.97);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 18px 48px rgba(0, 0, 0, 0.55);
+}

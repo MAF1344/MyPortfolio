@@ -13,7 +13,7 @@ export default function Hero() {
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
-            <a href="#projects" className="rounded-full bg-ink px-5 py-2.5 font-body text-sm font-medium text-canvas transition-transform hover:scale-[1.03]">
+            <a href="#projects" className="theme-primary rounded-full bg-ink px-5 py-2.5 font-body text-sm font-medium text-canvas transition-transform hover:scale-[1.03]">
               Lihat Project
             </a>
             <a href="#mini-projects" className="glass-panel rounded-full px-5 py-2.5 font-body text-sm font-medium text-ink transition-transform hover:scale-[1.03]">
