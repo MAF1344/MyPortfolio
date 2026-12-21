@@ -167,13 +167,7 @@ export default function ThemeSwitcher({className}: ThemeSwitcherProps) {
           <ThemeIcon name={current.icon} className="h-4 w-4 shrink-0" />
         </span>
         <span className="min-w-0 max-w-[4.5rem] truncate font-body text-xs font-medium leading-none sm:max-w-none">{current.label}</span>
-        <svg
-          viewBox="0 0 20 20"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1.8"
-          aria-hidden="true"
-          className={`h-3 w-3 shrink-0 transition-transform duration-200 motion-reduce:transition-none ${open ? 'rotate-180' : ''}`}>
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true" className={`h-3 w-3 shrink-0 transition-transform duration-200 motion-reduce:transition-none ${open ? 'rotate-180' : ''}`}>
           <path strokeLinecap="round" strokeLinejoin="round" d="M5 7.5l5 5 5-5" />
         </svg>
       </button>
@@ -202,9 +196,7 @@ export default function ThemeSwitcher({className}: ThemeSwitcherProps) {
                   selectTheme(item.id);
                   closeAndFocusTrigger();
                 }}
-                className={`theme-switcher-option flex w-full items-start gap-2.5 rounded-xl px-3 py-2 text-left ${
-                  isActive ? 'text-ink' : 'text-ink-muted hover:text-ink'
-                }`}>
+                className={`theme-switcher-option flex w-full items-start gap-2.5 rounded-xl px-3 py-2 text-left ${isActive ? 'text-ink' : 'text-ink-muted hover:text-ink'}`}>
                 <span className="mt-0.5 shrink-0" style={{color: item.accent}}>
                   <ThemeIcon name={item.icon} className="h-4 w-4" />
                 </span>
